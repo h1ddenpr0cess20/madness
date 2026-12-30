@@ -1,4 +1,4 @@
-import { createAudio as createEngineAudio, NOTE } from 'madness-engine/audio';
+import { createAudio as createEngineAudio, NOTE } from 'madness-classics/audio';
 
 /**
  * Every sound, made on the spot with the engine's Web Audio (`tone`, `burst`

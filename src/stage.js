@@ -12,8 +12,8 @@
  */
 
 import { createStage as createEngineStage } from 'madness-engine/stage';
-import { paintRoom } from 'madness-engine/textures/rooms/studio';
-import { paintSky } from 'madness-engine/textures/skies/haze';
+import { paintRoom } from 'madness-classics/textures/rooms/studio';
+import { paintSky } from 'madness-classics/textures/skies/haze';
 import { createView } from 'madness-engine/views/arcade';
 
 /** How far back the camera sits at zoom 1, and its lens. Where round the marble it is, is the view's. */
