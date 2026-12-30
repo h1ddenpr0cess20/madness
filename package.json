@@ -21,6 +21,7 @@
     "vite": "^8.3.1"
   },
   "dependencies": {
-    "madness-engine": "github:h1ddenpr0cess20/madness-engine#200d5e42cb545492b40c99976511562ffe493664"
+    "madness-classics": "github:h1ddenpr0cess20/madness-classics#3b3d5f4447ffc7477e9caecde00f1b9b7d73dc7b",
+    "madness-engine": "github:h1ddenpr0cess20/madness-engine#bdd69b6f9a80d33b5f7dbbd8f5e6c7e48c2b0c8b"
   }
 }
